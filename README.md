@@ -1,6 +1,10 @@
 # Merapi Grand Prix
 
-A top-down arcade racer for make.fun's "Make the best racing game" bounty
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/kainze29/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/kainze29/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+A top-down arcade racer for [make.fun's "Make the best racing game" bounty](https://make.fun/bounty/best-racing-game-20261202-2000)
 (best-racing-game-20261202-2000). Three laps around the Merapi Ring, a
 volcano circuit you can read in one screenshot, against three rivals.
 
